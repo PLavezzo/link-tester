@@ -1,0 +1,82 @@
+╔══════════════════════════════════════════════════════════════════╗
+║          COMO GERAR O EXECUTÁVEL DO TESTADOR DE LINKS           ║
+╚══════════════════════════════════════════════════════════════════╝
+
+📋 PRÉ-REQUISITOS:
+  • Python instalado
+  • Dependências instaladas (executar: pip install -r requirements.txt)
+  • Google Chrome instalado
+
+
+🪟 WINDOWS:
+  1. Abra o Prompt de Comando (CMD) nesta pasta
+  2. Execute: gerar_executavel.bat
+  3. Aguarde a geração
+  4. O arquivo TestadorDeLinks.exe será criado
+
+
+🍎 MAC/LINUX:
+  1. Abra o Terminal nesta pasta
+  2. Execute: chmod +x gerar_executavel.sh
+  3. Execute: ./gerar_executavel.sh
+  4. Aguarde a geração
+  5. O arquivo TestadorDeLinks será criado
+
+
+📦 COMO USAR O EXECUTÁVEL:
+
+  1. Coloque o executável em uma pasta
+  2. Crie um arquivo links.txt na mesma pasta
+  3. Adicione os links no arquivo (um por linha)
+  4. Execute o programa:
+     • Windows: Duplo clique em TestadorDeLinks.exe
+     • Mac/Linux: Execute ./TestadorDeLinks no terminal
+  
+  5. Aguarde o processamento
+  6. O resultado será salvo em resultados_links.xlsx
+
+
+⚙️ O QUE O PROGRAMA FAZ:
+
+  ✓ Abre cada link do arquivo links.txt
+  ✓ Testa se o site está funcionando
+  ✓ Detecta redirecionamentos
+  ✓ Identifica erros (404, timeout, etc.)
+  ✓ Detecta sites com autenticação (Microsoft, Google)
+  ✓ Salva tudo em uma planilha Excel
+
+
+🔧 PROBLEMAS COMUNS:
+
+  ❌ "Arquivo links.txt não encontrado"
+     → Crie o arquivo links.txt na mesma pasta do executável
+
+  ❌ "Erro ao iniciar navegador"
+     → Instale o Google Chrome
+     → Atualize o ChromeDriver
+
+  ❌ Executável não abre
+     → Windows: Verifique se o antivírus não bloqueou
+     → Mac: Execute no terminal para ver erros
+
+
+💡 DICAS:
+
+  • O navegador Chrome vai abrir e você verá os sites carregando
+  • Use Ctrl+C para cancelar a qualquer momento
+  • Fechar o Chrome também cancela o processo
+  • O progresso até o cancelamento será salvo
+  • Adicione # no início da linha no links.txt para comentários
+
+
+📁 ESTRUTURA DE ARQUIVOS:
+
+  pasta/
+  ├── TestadorDeLinks.exe (ou TestadorDeLinks)
+  ├── links.txt
+  └── resultados_links.xlsx (será criado após execução)
+
+
+═══════════════════════════════════════════════════════════════════
+
+Dúvidas? O script funciona normalmente com: python link_tester.py
